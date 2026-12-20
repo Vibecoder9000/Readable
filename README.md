@@ -1,12 +1,12 @@
-# SillyTavern
+# Readable
 
-LLM Frontend for Power Users
+**The best LLM frontend. Designed for observability and control.**
 
 ---
 
-## Fork Features
+## Features
 
-This fork adds significant enhancements to SillyTavern while staying synced with upstream staging. Below is a comprehensive list of features unique to this fork.
+Readable is a power-user LLM frontend with a focus on observability and control. Below is a comprehensive list of its features.
 
 ### Chat Tabs
 
@@ -127,7 +127,7 @@ A per-message analysis workspace for llama.cpp users. Under development until my
 - Captures full generation internals per swipe (prompt/completion readouts, layers, top readouts, logprobs) via the `llamacpp_jspace_analyzer` option
 - Includes an "analyst" - a Connection Manager profile that reviews the capture
 
-### Enhanced Background Gallery (mostly pushed to staging by now)
+### Enhanced Background Gallery
 
 A complete overhaul of the background image selector:
 
@@ -195,39 +195,31 @@ Enhanced file handling capabilities:
 - **Tailscale Support** - `remote-link-tailscale.cmd` for Tailscale remote access configuration, plus network configuration for Tailscale deployments
 - **LLM Background Control** - Syntax for LLMs to set chat backgrounds via macro (note to self, add documentation)
 - **Batched Token Counting** - OpenAI token counts are microtask-batched into a single request (`count-batch`) to cut down per-message HTTP overhead
-- **Many other things that speed up SillyTavern**
+- **Many other performance improvements**
 
 ---
 
 ## Installation
 
-This fork follows the same installation process as upstream SillyTavern. To move your data, copy the `data/` folder over.
+To install Readable, clone the repository and use the start script for your platform. If you are migrating an existing setup, copy its `data/` directory into the checkout.
 
 ```bash
-git clone https://github.com/Vibecoder9000/SillyTavern.git
-cd SillyTavern
+git clone https://github.com/Vibecoder9000/Readable.git
+cd Readable
 git switch staging
-start.bat
 ```
 
-For your safety, you can review the code differences from this fork to upstream: 
-https://github.com/SillyTavern/SillyTavern/compare/staging...Vibecoder9000:SillyTavern:staging
-And backwards from upstream to this fork:
-https://github.com/Vibecoder9000/SillyTavern/compare/staging...SillyTavern:SillyTavern:staging
+Then start the server:
+
+- **Windows:** `start.bat`
+- **Linux / macOS:** `./start.sh`
 
 ---
 
-## Upstream Resources
+## Credits
 
-- Upstream GitHub: <https://github.com/SillyTavern/SillyTavern>
-- Docs: <https://docs.sillytavern.app/>
-- Discord: <https://discord.gg/sillytavern>
-- Reddit: <https://reddit.com/r/SillyTavernAI>
-
-## Fork Repository
-
-- GitHub: <https://github.com/Vibecoder9000/SillyTavern>
+Readable is a derivative work based on [SillyTavern](https://github.com/SillyTavern/SillyTavern), an open-source LLM frontend. Thanks to the SillyTavern project and its contributors for the foundation.
 
 ## License
 
-AGPL-3.0
+Readable is licensed under the GNU Affero General Public License v3.0. See [LICENSE](LICENSE) for the full license text.
