@@ -51,15 +51,7 @@ A simulated world where your characters live as agents on a map. This one's stil
 
 ### Reasoning Rewrite
 
-Automatically rewrites a model's reasoning/thinking trace after reasoning ends and generation begins. Good for Gemini and similar corse reasoning models.
-
-### Prompt Cache Guard & Message Chunker
-
-Built-in prompt caching protection.
-
-- **Message chunker** - Drops old chat history in whole chunks instead of one message per turn
-- **Button cache indicators** - The **Send** button, the last message's swipe-right arrow, and **Regenerate** show a color-coded estimated cache-hit percentage.
-- **Telemetry & Logs drawer** - Tracks expected vs. actual prompt cache hit rates, token counts, and API/estimated spend.
+Automatically rewrites a model's reasoning/thinking trace after reasoning ends and generation begins. Good for Gemini and similar coarse reasoning models.
 
 ### Native Tool Calling System
 
@@ -122,7 +114,7 @@ A complete tool calling infrastructure that enables LLMs to interact with your s
 
 ### J-Space Analyzer
 
-A per-message analysis workspace for llama.cpp users. Under development until my PC is fixed and I can actually run the model.
+A per-message analysis workspace for llama.cpp users. Under development.
 
 - Captures full generation internals per swipe (prompt/completion readouts, layers, top readouts, logprobs) via the `llamacpp_jspace_analyzer` option
 - Includes an "analyst" - a Connection Manager profile that reviews the capture
@@ -162,17 +154,11 @@ A complete overhaul of the background image selector:
   - Chrome/Firefox performance optimizations
 
 - **UI Enhancements**
-  - Thumbnail zoom in/out controls to resize gallery tiles
-  - Bulk ZIP download for multi-selected backgrounds as a single streamed archive
   - Lock button to prevent accidental changes
   - Jump to top button
   - Rename with conflict resolution (appends number)
   - Date sorting option
   - Mobile-friendly popup design
-
-### Boot & Load Performance
-
-Consolidated startup, bundled & compressed assets, deferred non-critical loading, and faster extension loading. This means most extensions are not compatible.
 
 ### Per-User Sandbox System
 
@@ -193,8 +179,7 @@ Enhanced file handling capabilities:
 ### Additional Improvements
 
 - **Tailscale Support** - `remote-link-tailscale.cmd` for Tailscale remote access configuration, plus network configuration for Tailscale deployments
-- **LLM Background Control** - Syntax for LLMs to set chat backgrounds via macro (note to self, add documentation)
-- **Batched Token Counting** - OpenAI token counts are microtask-batched into a single request (`count-batch`) to cut down per-message HTTP overhead
+- **LLM Background Control** - Syntax for LLMs to set chat backgrounds via macro
 - **Many other performance improvements**
 
 ---
