@@ -16,7 +16,7 @@
         "@jimp/plugin-crop": "^1.6.0",
         "@jimp/plugin-displace": "^1.6.0",
         "@jimp/plugin-fisheye": "^1.6.0",
-        "@jimp/plugin-flip": "^1.6.0",
+        "@jimp/plugin-flip": "^2.3.0",
         "@jimp/plugin-mask": "^1.6.0",
         "@jimp/plugin-quantize": "^1.6.0",
         "@jimp/plugin-resize": "^1.6.0",
